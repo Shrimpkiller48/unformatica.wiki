@@ -1,0 +1,1 @@
+Milan is ook slim maar wel een beetje raar soms.
